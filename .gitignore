@@ -1,0 +1,14 @@
+.env*
+*.key
+*.pem
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.db*
+*.log
+artifacts/
+reports/
+*.zip
+*.pdf
+build/
